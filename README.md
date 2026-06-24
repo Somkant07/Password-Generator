@@ -55,4 +55,4 @@ python password_generator.py
 
 "Somkant Sharma"
 GitHub: https://github.com/Somkant07
-LinkedIn: www.linkedin.com/in/somkant-sharma
+LinkedIn: www.linkedin.com/in/somkant-sharmaecho "# Password-Generator" >> README.md
